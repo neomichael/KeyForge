@@ -1,0 +1,14 @@
+# .aiexclude
+
+node_modules/
+.venv/
+.vscode/
+env/
+build/
+dist/
+out/
+.git/
+__pycache__/
+*.min.js
+*.log
+*.sqlite3

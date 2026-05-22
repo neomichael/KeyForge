@@ -1,0 +1,6 @@
+1. add one row above numbers keys row which is top row
+2. exam pattern is  ASDFASDFGHJKL;
+3. THE exam PATTERN will appear in size twice big compare to below numbers key printing size.
+ and it will show these pattern above numbers key. 
+4. exam pattern board will show these letter at the same time.board should have dual line boarder surrounded. also put location in centralize alignment.
+5. Once user input is match the pattern one by one from most left to right. the individual letter will disappear at the same location of it original display.

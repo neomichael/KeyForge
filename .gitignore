@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Distribution / packaging (PyInstaller)
+build/
+dist/
+*.egg-info/
+*.spec
+
+# OS generated files (Windows)
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# Project specific
+config/record.txt

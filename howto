@@ -1,0 +1,23 @@
+How to Package KeyForge as a Standalone Executable
+To release this for users who do not have Python installed, you will use a library called PyInstaller. It bundles your Python scripts, the PySide6 libraries, and the Python environment into a single clickable executable.
+
+Note: PyInstaller does not cross-compile. To build a Windows .exe, you must run the build command on a Windows machine. To build an Ubuntu Linux binary, you must run it on an Ubuntu machine.
+
+1. Packaging for Windows 10 / 11
+Open your command prompt or PowerShell inside your KeyForge directory on your Windows machine and run:
+
+pip install pyinstaller
+pyinstaller --noconsole --onefile --windowed main.py
+--noconsole hides the background command-line terminal window.
+--onefile bundles everything into one neat main.exe.
+--windowed optimizes it for GUI applications like PySide6.
+Result: You will find your executable file inside the newly generated dist/ folder. You can rename main.exe to KeyForge.exe and send it to any Windows user!
+
+2. Packaging for Ubuntu 26.04
+Transfer your project files to your Ubuntu machine (or an Ubuntu 26.04 Docker container/Virtual Machine), open the terminal in the project directory, and run:
+
+sudo apt-get install python3-pip (if you don't have pip)
+pip3 install pyinstaller pyside6
+pyinstaller --noconsole --onefile main.py
+Result: You will find an executable file named main in the dist/ folder. You can rename this to KeyForge and distribute it to your Ubuntu users. They can run it natively by double-clicking it or executing ./KeyForge in their terminal.
+(Note: Because your app generates a config folder relative to the executable, it will safely create pattern.txt and record.txt in the same directory wherever the user places the final program!)
